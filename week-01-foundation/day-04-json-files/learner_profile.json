@@ -1,0 +1,19 @@
+{
+    "name": "Jyoti",
+    "goal": "AI Application Developer",
+    "daily_study_hours": 2,
+    "current_week": 1,
+    "current_day": 4,
+    "completed": false,
+    "topics": [
+        "Python for production",
+        "JSON",
+        "File handling",
+        "REST API basics"
+    ],
+    "progress": {
+        "completed_days": 4,
+        "total_days": 5,
+        "percentage": 80
+    }
+}
